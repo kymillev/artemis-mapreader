@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "artemis-mapreader"
+version = "0.1.0"
+description = "Inference for the MapReader text spotter."
+requires-python = ">=3.12"
+dependencies = [
+    "mapreader==1.8.3",
+    "numpy>=1.26",
+    "Pillow>=9",
+    "supervision",
+    "jupyterlab>=4,<5",
+    "torch==2.14.1",
+    "torchvision==0.29.1",
+]
+
+# MapReader 1.8.3 requires torch<=2.12 and torchvision<=0.27.
+# 2.14.1 is the last PyTorch release with CUDA 12.6 wheels.
+[tool.uv]
+override-dependencies = [
+    "torch==2.14.1",
+    "torchvision==0.29.1",
+]
+
+[tool.setuptools.packages.find]
+include = ["artemis*", "maptext_torch*"]

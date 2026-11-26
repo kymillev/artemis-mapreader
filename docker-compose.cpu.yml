@@ -1,0 +1,12 @@
+services:
+  notebook:
+    build:
+      context: .
+      dockerfile: Dockerfile.cpu
+    image: artemis-mapreader:cpu
+    ports:
+      - '8888:8888'
+    shm_size: 2gb
+    working_dir: /workspace
+    volumes:
+      - .:/workspace

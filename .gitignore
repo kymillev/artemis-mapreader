@@ -218,3 +218,13 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Model weights
+weights/*
+!weights/.gitkeep
+
+# Sample dataset
+dataset/*
+!dataset/reduced_cadastre_sample/
+dataset/reduced_cadastre_sample/*
+!dataset/reduced_cadastre_sample/sheets/

@@ -1,0 +1,11 @@
+services:
+  notebook:
+    build: .
+    image: artemis-mapreader
+    ports:
+      - '8888:8888'
+    gpus: all
+    shm_size: 2gb
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
