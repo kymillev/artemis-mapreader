@@ -6,8 +6,8 @@ Install with Docker, or with [uv](https://docs.astral.sh/uv/).
 
 Two options:
 
-- To run on **GPU**: `docker compose up --build` (Needs an NVIDIA GPU)
-- To run on **CPU**: `docker compose -f docker-compose.cpu.yml up --build`
+- To run on **GPU**: `docker compose up` (Needs an NVIDIA GPU)
+- To run on **CPU**: `docker compose -f docker-compose.cpu.yml up`
 
 ### Installing Docker on Windows
 
