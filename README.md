@@ -1,6 +1,6 @@
-# Artemis
+# Text Recognition on Maps via MapReader
 
-This repository contains the code from the Artemis project to run the finetuned text spotting models with [MapReader](https://mapreader.readthedocs.io/). The spotter runs on PyTorch and is based on the original Detectron2 [MapTextPipeline](https://github.com/yyyyyxie/MapTextPipeline).
+This repository contains the code from the Artemis & CLARIAH-VL+ projects to run the fine-tuned text spotting models with [MapReader](https://mapreader.readthedocs.io/). The spotter runs on PyTorch and is based on the original Detectron2 [MapTextPipeline](https://github.com/yyyyyxie/MapTextPipeline).
 
 ## Getting started
 
@@ -26,3 +26,15 @@ cd artemis-mapreader
 
 - To run on raster maps, open the [reduced cadastre notebook](inference_reduced_cadastre.ipynb).
 - For (georeferenced) IIIF maps, see the [IIIF notebook](inference_primitive_iiif.ipynb).
+
+### License
+
+The original code in this repository is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+This license does **not** extend to third-party software, libraries, model weights, or other assets used by this project. These components remain subject to their respective licenses and terms of use.
+
+Users are responsible for complying with the applicable licenses and terms for third-party components they use or redistribute.
+
+### Acknowledgements
+
+This research was supported by Artemis (Research Foundation - Flanders, FWO Grant 000124N) and CLARIAH-VL+ (FWO Grant I001525N)
